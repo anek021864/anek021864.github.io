@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>สวนเล็ก ๆ | ไม้ด่าง ไม้มงคล</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --green-dark: #1f3d2b;
+  --green-soft: #4f7f5f;
+  --bg: #f4f6f4;
+  --card: #ffffff;
+  --text: #2b2b2b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Prompt', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* HERO */
+.hero {
+  min-height: 80vh;
+  background: linear-gradient(
+      rgba(0,0,0,0.35),
+      rgba(0,0,0,0.35)
+    ),
+    url('hero.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero-content {
+  max-width: 700px;
+  color: #fff;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  opacity: 0.95;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 14px 36px;
+  background: var(--green-soft);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 40px;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #3f6a4e;
+}
+
+/* SECTION */
+section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 80px 20px;
+}
+
+section h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 50px;
+  color: var(--green-dark);
+}
+
+/* GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.card-body h3 {
+  margin: 0 0 8px;
+  font-weight: 500;
+}
+
+.status {
+  font-size: 0.9rem;
+  color: var(--green-soft);
+}
+
+/* ABOUT */
+.about {
+  max-width: 800px;
+  margin: auto;
+  background: var(--card);
+  padding: 40px;
+  border-radius: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+/* FOOTER */
+footer {
+  background: var(--green-dark);
+  color: #fff;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+footer h2 {
+  color: #fff;
+}
+
+footer p {
+  opacity: 0.9;
+}
+
+footer .btn {
+  background: #ffffff;
+  color: var(--green-dark);
+  margin: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<!-- HERO -->
+<div class="hero" style="background-image:
+  linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+  url('garden.jpg');">
+  <div class="hero-content">
+    <h1>สวนเล็ก ๆ ที่ปลูกและดูแลเองทุกต้น</h1>
+    <p>ไม้ด่าง ไม้มงคล จากสวนจริง ไม่เร่งขาย</p>
+    <a href="#plants" class="btn">ดูต้นไม้ในสวน</a>
+  </div>
+  <p style="margin-top:40px; font-size:0.9rem; opacity:0.8;">
+  🌿 รูปถ่ายจากสวนจริง | อัปเดตล่าสุด
+</p>
+</div>
+
+
+<!-- PLANTS -->
+<section id="plants">
+  <h2>ต้นไม้บางส่วนในสวน</h2>
+
+  <div class="gallery">
+    <div class="card">
+      <img src="1.jpg">
+      <div class="card-body">
+        <h3>โชคเก้าชั้น ชมพู</h3>
+        <div class="status">สถานะ: ว่าง</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="2.jpg">
+      <div class="card-body">
+        <h3>อโกลนีมา ใบด่าง</h3>
+        <div class="status">สถานะ: จองแล้ว</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="3.jpg">
+      <div class="card-body">
+        <h3>ฟิโลใบยาว</h3>
+        <div class="status">สถานะ: ขายแล้ว</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section>
+  <h2>เกี่ยวกับสวน</h2>
+  <div class="about">
+    <p>
+      สวนเล็ก ๆ ที่บ้าน ดูแลเองทุกต้น  
+      ไม่เร่งขาย ไม่ขายต้นที่ยังไม่สวย  
+      รูปทุกภาพคือของจริง ถ่ายเอง  
+      อยากให้คนซื้อได้ต้นไม้ที่เลี้ยงต่อได้สบายใจ
+    </p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<footer>
+  <h2>ติดต่อสอบถาม</h2>
+  <p>คุยกันตรง ๆ ได้เลยครับ</p>
+  <a class="btn" href="https://line.me/ti/p/~yourlineid">LINE</a>
+  <a class="btn" href="https://facebook.com/yourpage">Facebook</a>
+</footer>
+
+</body>
+</html>
